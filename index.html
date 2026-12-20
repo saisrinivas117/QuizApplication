@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Quiz App</h1>
+        <p>Welcome! Test Your Knowledge</p>
+
+        <button id="start-btn">Start Quiz</button>
+
+        <div id="quiz-box" style="display: none;">
+
+            <h2 id="Question">Question Appears Here</h2>
+
+            <div id="answer-buttons">
+                <button class="answer-btn">Option A</button>
+                <button class="answer-btn">Option B</button>
+                <button class="answer-btn">Option C</button>
+                <button class="answer-btn">Option D</button>
+            </div>
+
+        </div>
+
+        <p id="result"></p>
+
+        <button id="next-btn" style="display: none;">Next Question</button>
+
+    </div>
+
+    <script src="logic.js"></script>
+
+</body>
+</html>

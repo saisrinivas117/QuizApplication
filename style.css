@@ -1,0 +1,112 @@
+
+/* Apply to all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Whole page design */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main quiz box */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Question */
+h2 {
+    color: #333;
+    font-size: 21px;
+    margin: 25px 0;
+}
+
+/* All buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Start and Next buttons */
+#start-btn,
+#next-btn {
+    background-color: #667eea;
+    color: white;
+    font-weight: bold;
+}
+
+/* Start and Next hover */
+#start-btn:hover,
+#next-btn:hover {
+    background-color: #5266d5;
+}
+
+/* Answer buttons */
+.answer-btn {
+    background-color: #f1f3f8;
+    color: #333;
+    border: 2px solid #ddd;
+    text-align: left;
+}
+
+/* Hover effect */
+.answer-btn:hover:not(:disabled) {
+    background-color: #e0e7ff;
+    border-color: #667eea;
+}
+
+/* Correct answer */
+.answer-btn.correct {
+    background-color: #c8f7d2;
+    border-color: green;
+    color: #333;
+}
+
+/* Wrong answer */
+.answer-btn.incorrect {
+    background-color: #ffd1d1;
+    border-color: red;
+    color: #333;
+}
+
+/* Disabled buttons */
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* Result message */
+#result {
+    font-weight: bold;
+    margin-top: 15px;
+}
